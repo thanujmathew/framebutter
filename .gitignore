@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*_framebutter.*
+*_compare.mp4
+*_motion.png
