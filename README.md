@@ -8,24 +8,24 @@ original file is never changed. Everything runs on your own computer.
 
 ## Before and after
 
-Before is on the left, FrameButter on the right. Click a preview to open the video, which also shows part of it
-slowed down 3x.
+Before is on the left, FrameButter on the right. Click a preview to download the full video, which also
+shows part of it slowed down 3x.
 
 **Talking to camera**: 93 stuck frames down to 6 over the full 30-second clip
 
-[![Talking to camera, before and after](docs/examples/talking.webp)](docs/examples/talking.mp4)
+[![Talking to camera, before and after](docs/examples/talking.webp)](docs/examples/talking.mp4?raw=true)
 
 **Fast action**: 30 stuck frames down to 6. Some very fast frames were left alone on purpose
 
-[![Fast action, before and after](docs/examples/biker.webp)](docs/examples/biker.mp4)
+[![Fast action, before and after](docs/examples/biker.webp)](docs/examples/biker.mp4?raw=true)
 
 **Fine lines**: uneven movement down from 22% to 13%
 
-[![Fine lines, before and after](docs/examples/waves.webp)](docs/examples/waves.mp4)
+[![Fine lines, before and after](docs/examples/waves.webp)](docs/examples/waves.mp4?raw=true)
 
 **Close-up**: uneven movement down from 27% to 18%
 
-[![Close-up, before and after](docs/examples/house.webp)](docs/examples/house.mp4)
+[![Close-up, before and after](docs/examples/house.webp)](docs/examples/house.mp4?raw=true)
 
 These numbers come from FrameButter's own movement measurement, with RIFE installed.
 
