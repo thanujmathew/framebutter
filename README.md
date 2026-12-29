@@ -53,13 +53,23 @@ These numbers come from FrameButter's own movement measurement, with RIFE instal
 
 ## Install
 
-You need [FFmpeg](https://ffmpeg.org/download.html) and [Python 3](https://www.python.org/downloads/). Put this folder in
-your Claude skills folder, named `framebutter`:
+With [Node.js](https://nodejs.org) installed, run:
+
+```
+npx skills add thanujmathew/framebutter -g
+```
+
+FrameButter also needs [FFmpeg](https://ffmpeg.org/download.html), [Python 3](https://www.python.org/downloads/) and two
+Python packages:
+
+```
+pip install numpy opencv-python
+```
+
+**Without Node.js:** download this page as a ZIP and put the folder in your Claude skills folder, named `framebutter`:
 
 - Windows: `C:\Users\<you>\.claude\skills\framebutter`
 - macOS and Linux: `~/.claude/skills/framebutter`
-
-Then, inside that folder: `pip install -r requirements.txt`
 
 ### RIFE (optional, recommended)
 
@@ -101,7 +111,6 @@ Tested on Windows 11 with an NVIDIA card. macOS and Linux should work but have n
 - **RIFE** by [hzwer and contributors](https://github.com/hzwer/Practical-RIFE), run through
   [rife-ncnn-vulkan](https://github.com/nihui/rife-ncnn-vulkan) by nihui and the TNTwise builds. Not included here.
 - Built with FFmpeg, OpenCV and NumPy.
-- Made with the help of Claude.
 
 ## Licence
 
